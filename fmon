@@ -1,1 +1,7 @@
 #!/usr/bin/python3
+
+################################################################################
+# fmon - a file monitoring tool
+# This file contains a Python 3 script used to monitor files and file changes.
+################################################################################
+
